@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0a0a0a" />
+    <title>Reels</title>
+  </head>
+  <body>
+    <div id="app" class="app">
+      <main
+        class="reels-viewport"
+        id="reels-viewport"
+        tabindex="0"
+      >
+        <div class="reels-track" id="reels-track"></div>
+      </main>
+      <div class="actions">
+        <button
+          type="button"
+          class="actions-btn"
+          id="btn-share"
+        >
+          <iconify-icon
+            class="actions-btn__icon"
+            icon="mdi:share-variant"
+            width="24"
+            height="24"
+            noobserver
+            aria-hidden="true"
+          ></iconify-icon>
+        </button>
+        <button
+          type="button"
+          class="actions-btn actions-btn--muted"
+          id="btn-mute"
+        >
+          <iconify-icon
+            class="actions-btn__icon actions-btn__icon--muted"
+            icon="mdi:volume-off"
+            width="24"
+            height="24"
+            noobserver
+            aria-hidden="true"
+          ></iconify-icon>
+          <iconify-icon
+            class="actions-btn__icon actions-btn__icon--unmuted"
+            icon="mdi:volume-high"
+            width="24"
+            height="24"
+            noobserver
+            aria-hidden="true"
+          ></iconify-icon>
+        </button>
+      </div>
+      <div
+        id="share-status"
+        class="share-status"
+        role="status"
+      ></div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
